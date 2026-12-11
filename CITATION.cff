@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying article."
+type: software
+title: "COI barcode machine learning benchmark with mosquitoes"
+authors:
+  - family-names: "Hoyos López"
+    given-names: "Richard"
+    orcid: "https://orcid.org/0000-0003-1195-681X"
+    affiliation: "Department of Sanitary and Environmental Engineering, Universidad Pontificia Bolivariana (UPB), Montería Campus, Colombia"
+    email: "richard.hoyos@upb.edu.co"
+keywords:
+  - DNA barcoding
+  - COI
+  - Culicidae
+  - machine learning
+# Add a DOI and release date after publication; do not invent them.
